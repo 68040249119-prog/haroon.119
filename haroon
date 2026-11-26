@@ -1,0 +1,24 @@
+// See https://aka.ms/new-console-template for more information
+Console.Clear();
+Console.WriteLine("Hello, World!");
+Console.WriteLine("Welcome to .NET");
+Console.WriteLine("Haroon");
+Console.WriteLine("68040249119");
+strLine("#", 40);
+Console.WriteLine("โปรแกรมแนะนำตัวเอง");
+Console.Write("โปรดกรอกชื่อของคุณ: ");
+string name = Console.ReadLine();
+Console.WriteLine("สวัสดี , " + name + "!");
+strLine("=H", 40);
+Console.WriteLine("ขอบคูณที่ใช้โปรแกรมของฉัน!");
+
+//ทดสอบสร้าง Function
+void strLine(string strInput , int n)
+{
+    string strOutput = "";
+    for (int i = 0; i < n; i++)
+    {
+        strOutput += strInput;
+    }
+    Console.WriteLine(strOutput);
+}
